@@ -1,11 +1,39 @@
 # Welcome to the RevCode wiki!
 <br>
-  ** RevCode ** is a new revo
+    <b>RevCode</b>   คือสิ่งที่จะมาปฏิวัติวิธีการเขียนโปรแกรมของทุกคนตลอดไป เพราะเราจะเปลี่ยนอิริยาบถของคุณให้เป็นสุดยอดโค้ด นั่นหมายความว่า ไม่ว่าคุณจะทำอะไรอยู่ กินข้าว เดินทางไปทำงาน หรือแม้แต่กำลังละเมอ คุณก็สามารถโค้ดด้วยคำพูดของคุณได้
 
 
+* Speech to text
+  * รองรับภาษาไทย,ภาษาถิ่น,ภาษาอังกฤษ,และอื่นๆ
+    * รับ input เสียง
+    * preprocess raw radio ( streaming )
+    * translate audio to text
 
-#### เว็บไซต์นี้เริ่มจากวิชา  (01200101) ภาคปลาย ปีการศึกษา 2560 และได้รับความร่วมจากหลายๆคนพัฒนาต่อมา
-## Faculty of Engineering - Kasetsart University
+* Platform
+  * รับเสียงแบบ Real-time
+    * ขอ permission ของ platform
+    * ทำหน้าต่างควบคุม
+  * แสดงผลการคำนวณ
+    * แสดง syntax ของภาษา
+    * แก้คำได้ + learning
+  * เมนูควบคุม ( Navigation )
+    * เลือกวิธีการ
+    * ภาษาที่รับ
+    * ภาษาที่แปลง
+
+* Text to code
+  * เปลี่ยน text ให้เป็น pseudocode
+    * preprocess
+    * match คำพูดเป็นคำเขียน
+    * จัดเรียง grammar ของ pseudocode
+    * translate text to code 
+  * เปลี่ยน pseudocode ให้เป็นภาษาที่ต้องการ
+    * เปรียบเทียบ pseudocode กับคำสั่งในภาษานั้น ๆ 
+  * จัด syntax ตามภาษาแต่ละภาษา
+    * จัดเรียงคำสั่งที่ได้ให้เข้ากับรูปแบบของแต่ละภาษา
+
+#### โครงงานนี้เป้นส่วนหนึ่งของรายวิชา Sofeware Engineering (01204341) ภาคต้น ปีการศึกษา 2562 
+## Department of Computer Engineering - Kasetsart University
 
 ### Our Team
 ลำดับที่ | ชื่อ-นามสกุล |  รหัสนิสิต 
