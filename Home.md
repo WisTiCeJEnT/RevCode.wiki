@@ -32,7 +32,7 @@
   * จัด syntax ตามภาษาแต่ละภาษา
     * จัดเรียงคำสั่งที่ได้ให้เข้ากับรูปแบบของแต่ละภาษา
 
-#### โครงงานนี้เป้นส่วนหนึ่งของรายวิชา Sofeware Engineering (01204341) ภาคต้น ปีการศึกษา 2562 
+#### โครงงานนี้เป้นส่วนหนึ่งของรายวิชา Software Engineering (01204341) ภาคต้น ปีการศึกษา 2562 
 ## Department of Computer Engineering - Kasetsart University
 
 ### Our Team
